@@ -1,5 +1,5 @@
 # Introducing POWA ! 
-# A new PostgreSQL Workload Analyzer
+## A new PostgreSQL Workload Analyzer
 
 _Paris, August 18th 2014_
 
