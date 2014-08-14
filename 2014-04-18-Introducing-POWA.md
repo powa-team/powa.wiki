@@ -1,4 +1,6 @@
-_Paris, August 18th_
+#Introducing POWA ! a new PostgreSQL Workload Analyzer
+
+_Paris, August 18th 2014_
 
 DALIBO is proud to present the first release of POWA, a brand new performance tool for PostgreSQL.
 
