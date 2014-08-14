@@ -2,9 +2,13 @@ _Paris, August 18th_
 
 DALIBO is proud to present the first release of POWA, a brand new performance tool for PostgreSQL.
 
+## Realtime traffic analysis and dynamic graphs
+
 POWA is a workload analyzer that gives a clear view of the current activity of your PostgreSQL with a query runtime graph and a block hit/read graph along with a chart of time consuming request over the specified time period. 
 
 If you click anywhere in one of the graphs, the chart will adjust and show you which queries where run at that time. If you click on a specific query, you will get additional graphs such as read/write time, number of rows affected, local and shared hit, etc.
+
+## Extending pg_stat_statements
 
 Basically PoWA is a PostgreSQL extension designed to historize informations given by the pg_stat_statements extension. It provides SQL SRF to gather useful information on a specified time interval.
 
@@ -26,6 +30,7 @@ using the GitHub tools or directly to powa@dalibo.com
 ## Links :
 
   * Download : [http://dalibo.github.io/powa/](http://dalibo.github.io/powa/)
+  * Demo : [http://demo-powa.dalibo.com](http://demo-powa.dalibo.com)
 
 
 --------------
