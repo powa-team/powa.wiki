@@ -7,7 +7,7 @@ DALIBO is proud to present the first release of POWA, a brand new performance to
 
 ## Realtime traffic analysis and dynamic graphs
 
-POWA is a workload analyzer that gives a clear view of the current activity of your PostgreSQL with a query runtime graph and a block hit/read graph along with a chart of time consuming request over the specified time period. 
+POWA is a workload analyzer that gives a clear view of the current activity of your PostgreSQL servers with a query runtime graph and a block hit/read graph along with a chart of time consuming request over the specified time period. 
 
 If you click anywhere in one of the graphs, the chart will adjust and show you which queries where run at that time. If you click on a specific query, you will get additional graphs such as read/write time, number of rows affected, local and shared hit, etc.
 
