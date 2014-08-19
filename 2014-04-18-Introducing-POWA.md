@@ -35,7 +35,7 @@ using the GitHub tools or directly to powa@dalibo.com
 ## Links :
 
   * Download : [http://dalibo.github.io/powa/](http://dalibo.github.io/powa/)
-  * Demo : [http://demo-powa.dalibo.com](http://demo-powa.dalibo.com)  (login/pass = demo/powa)
+  * Demo : [http://demo-powa.dalibo.com](http://demo-powa.dalibo.com)  (login/pass = powa/demo)
 
 
 --------------
