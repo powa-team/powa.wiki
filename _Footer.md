@@ -1,0 +1,1 @@
+Copyright [DALIBO](http://www.dalibo.com) / All content is available under the Creative Commons BY-SA License
