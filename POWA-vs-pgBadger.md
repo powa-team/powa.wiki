@@ -58,9 +58,10 @@ Test 2 |25284   | 22446  | 24730
 Which gives us this wonderfull graph:
 
 
-![performance impact of pgBadger and POWA](https://raw.githubusercontent.com/dalibo/powa/gh-pages/img/powa_vs_pgbadger.png)
+![performance impact of pgBadger and POWA](https://dalibo.github.io/powa/img/powa_vs_pgbadger.png)
 
 
 ### Links
 
 * http://www.depesz.com/2013/09/05/what-is-the-overhead-of-logging/
+* http://pgsnaga.blogspot.fr/2011/10/performance-impact-of-pgstatstatements.html
