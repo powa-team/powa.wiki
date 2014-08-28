@@ -15,6 +15,8 @@ Basically our tests show that:
 
 * With POWA, you may experience a decrease of -2% and -6% of the transaction per second (TPS) rate.
 
+All in all, we strongly feel that the performance impact of POWA and pgBadger is nothing compared to being in the dark and not knowing what is running on your database server.
+
 ## The benchmark
 
 ### Hardware
@@ -35,17 +37,25 @@ We defined scenarios
 
 ### 2 test runs
 
+We prepare the data like this:
+
 * Test 1 = ``pgbench -i -s 100 pgbench``
 * Test 2 = ``pgbench -i -s 10 pgbench``
 
-We ran ``vacuumdb -f -z pgbench`` before each test
+Then we ran the test on each scenario with:
 
-### Result
+``pgbench -c10 -j5 -T60 -v  pgbench``
 
-       |  A   | B   |  C
--------|----|------|----
-Test 1 |foo | foo  | foo
-Test 2 |bar | bar  | bar
+Note that we also ran ``vacuumdb -f -z pgbench`` before each test otherwise the result won't mean anything.
+
+### Results (in TPS)
+
+       |  A   | B     |  C
+-------|------|-------|----
+Test 1 |24215 | 21459 | 22585
+Test 2 |25284   | 22446  | 24730
+
+Which gives us this wonderfull graph:
 
 
 ![performance impact of pgBadger and POWA](https://raw.githubusercontent.com/dalibo/powa/gh-pages/img/powa_vs_pgbadger.png)
