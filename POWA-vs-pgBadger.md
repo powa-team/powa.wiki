@@ -11,9 +11,9 @@ Speaking of PostgreSQL: If you want to use pgBadger you need to log all queries 
 
 Basically our tests show that:
 
-* With pgBadger, you may experience a decrease of -10% of the transaction per second (TPS) rate. This is not due to pgBadger itself but to the logging overhaed of PostgreSQL (see links below for more details)
+* With pgBadger, you may experience a decrease of -10% of the transaction per second (TPS) rate. This is not due to pgBadger itself but to the logging overhead of PostgreSQL (see links below for more details)
 
-* With POWA, you may experience a decrease of -2% and -6% of the transaction per second (TPS) rate.
+* With POWA, you may experience a decrease of -2% and -6% of the transaction per second (TPS) rate due most to the pg_stat_statement overhead.
 
 All in all, we strongly feel that the performance impact of POWA and pgBadger is nothing compared to being in the dark and not knowing what is running on your database server.
 
@@ -33,7 +33,7 @@ We defined scenarios
 
 * A : a PostgreSQL instance without any query logging and without POWA
 * B : a PostgreSQL instance with ``log_min_duration_statement = 0``
-* C : a PostgreSQL instance with POWA
+* C : a PostgreSQL instance with POWA with pg_stat_statement
 
 ### 2 test runs
 
@@ -60,8 +60,20 @@ Which gives us this wonderfull graph:
 
 ![performance impact of pgBadger and POWA](https://dalibo.github.io/powa/img/powa_vs_pgbadger.png)
 
+## Disclaimer
 
-### Links
+This benchmark is not here to tell you that POWA is a better tool than pgBadger. These are 2 very different tools that will provide different reports. Moreover the PostgreSQL log collector (``log_min_duration_statement``) and ``pg_stat_statement`` are not the same thing at all (for instance ``pg_stat_statement`` will truncate request after 1024 characters).
+
+By the way the test itself is runned with pgBench which is not even barely close to a real-life usage. There may be some usecases were ``pgBadger+log_min_duration_statement`` has less negative impact then  ``POWA``+``pg_stat_statement``.
+
+What this benchmark  proves is simply that neither POWA, nor pgBadger have a significant performance decrease compared to the help they will provide. 
+
+And of course: **Do not believe this benchmark ! Make your own !**
+
+![](https://cdn-images.xda-developers.com/direct/1/7/8/7/8/1/9/forumrunner201212301151.jpg)
+
+
+## Links
 
 * http://www.depesz.com/2013/09/05/what-is-the-overhead-of-logging/
 * http://pgsnaga.blogspot.fr/2011/10/performance-impact-of-pgstatstatements.html
