@@ -27,7 +27,7 @@ All in all, we strongly feel that the performance impact of POWA and pgBadger is
 * shared_buffers = 1GB
 
 
-### 3 scénarios
+### 3 scenarios
 
 We defined scenarios 
 
