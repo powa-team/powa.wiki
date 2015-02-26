@@ -1,5 +1,7 @@
-# News
+
 ![](https://github.com/dalibo/powa/blob/master/img/powa_logo.410x161.png)
+
+# News
 ### V2.0
 
 * EN : [[2015-03-02-PoWA_2_Finding_the_missing_index]] 
