@@ -40,7 +40,6 @@ Third major improvement, with pg_qualstats PoWA is now collecting metrics about 
 
 Screenshot:
 
-![http://powa.readthedocs.org/en/latest/stats_extensions/pg_qualstats.html#where-is-it-used-in-powa-web](http://powa.readthedocs.org/en/latest/_images/pg_qualstats.png)
 
 
 ## Disruptive changes
