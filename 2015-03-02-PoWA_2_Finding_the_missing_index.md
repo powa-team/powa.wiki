@@ -6,7 +6,7 @@ DALIBO is proud to present the second release of PoWA, the PostgreSQL Workload A
 
 ## Complete rewrite of the User Interface
 
-The first major change is the new graphic design : we've rebuilt the web interface from scratch and placed it on a separate module called [powa-web](https://github.com/dalibo/powa-web). It is now easier to move the PoWA interface off of the database server.
+The first major change is the new graphic design : we've rebuilt the web interface from scratch and placed it on a separate module called [powa-web](https://github.com/dalibo/powa-web). It is now easier to move the PoWA interface out of the database server.
 
 The new interface is based on the previous version and it adds many improvements, including:
 
