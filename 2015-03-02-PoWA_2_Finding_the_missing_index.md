@@ -54,17 +54,18 @@ using the GitHub tools or directly to powa@dalibo.com
 ## Links :
 
 For PoWA 2.0:
-
-  * Download : [http://dalibo.github.io/powa/](http://dalibo.github.io/powa/)
-  * Demo : [http://demo-powa.dalibo.com](http://demo-powa.dalibo.com)  (login/pass = powa/demo)
-  * Doc : [http://powa.readthedocs.org/](http://powa.readthedocs.org/)
+  * Download: [http://dalibo.github.io/powa/](http://dalibo.github.io/powa/)
+  * Demo: [http://demo-powa.dalibo.com](http://demo-powa.dalibo.com)  (login/pass = powa/demo)
+  * Doc: [http://powa.readthedocs.org/](http://powa.readthedocs.org/)
+  * Mailing list: [https://groups.google.com/forum/?hl=fr#!forum/powa-users](https://groups.google.com/forum/?hl=fr#!forum/powa-users)
+  * Issues: [https://github.com/dalibo/powa/issues](https://github.com/dalibo/powa/issues)
 
 For the new stats extensions:
   * [pg_stat_kcache](https://github.com/dalibo/pg_stat_kcache)
   * [pg_qualstats](https://github.com/dalibo/pg_qualstats) 
 
-For the complete list of changes, please checkout the release note on
-[https://github.com/dalibo/powa/blob/master/CHANGELOG.md](https://github.com/dalibo/powa/blob/master/CHANGELOG.md)
+For the complete list of changes, please checkout the release note on [https://github.com/dalibo/powa/blob/master/CHANGELOG.md](https://github.com/dalibo/powa/blob/master/CHANGELOG.md)
+
 --------------
 
 **About POWA** :
