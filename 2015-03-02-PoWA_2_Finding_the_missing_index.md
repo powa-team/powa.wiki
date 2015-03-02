@@ -49,7 +49,7 @@ https://github.com/dalibo/powa/wiki/Moving-Fast-and-Breaking-Things)
 
 ## Credits & Licence 
 
-DALIBO would like to thank all the developers who contributed to this release, especially : Marc Cousin for the original idea and Julien Rouhaud for the hard work on the GUI.  
+DALIBO would like to thank all the developers who contributed to this release: Rodolphe Quiedeville, Hyunjun Kim, Grégoire Pineau, Ahmed Bessifi, exordium-frozen, Christopher Liu, menardorama and especially  Ronan Dunklau  and Julien Rouhaud for the hard work on the GUI.  
 
 POWA is an open project available under the PostgreSQL License. Any contribution to build a better tool is
 welcome. You just have to send your ideas, features requests or patches
