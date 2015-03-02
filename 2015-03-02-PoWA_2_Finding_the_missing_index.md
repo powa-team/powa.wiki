@@ -11,6 +11,13 @@ The first major change is the new graphic design : we've rebuilt the web interfa
 The new interface is based on the previous version and it adds many improvements, including:
 
 * More graphs
+* New types of graph : Histogramm / Pie Charts
+* New configuration view
+* New index suggestion widget
+* New physical resource consumption graphs
+* Better Global Query Chart
+* Breadcrumbs
+* Python 2.6, 2.7 and 3.4 compatibility
 * Better browser compatibility
 
 Screenshot:
