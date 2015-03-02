@@ -42,6 +42,7 @@ Screenshot:
 
 ![http://powa.readthedocs.org/en/latest/stats_extensions/pg_qualstats.html#where-is-it-used-in-powa-web](http://powa.readthedocs.org/en/latest/_images/pg_qualstats.png)
 
+
 ## Disruptive changes
 
 It was a hard choice but if we want to implement ground-breaking features like the Missing Index Finder, we need to use the latest capacities of PostgreSQL and thus we decided to drop the compatibility with PostgreSQL 9.3.
@@ -58,8 +59,7 @@ https://github.com/dalibo/powa/wiki/Moving-Fast-and-Breaking-Things)
 
 DALIBO would like to thank all the developers who contributed to this release: Rodolphe Quiedeville, Hyunjun Kim, Grégoire Pineau, Ahmed Bessifi, exordium-frozen, Christopher Liu, menardorama and especially  Ronan Dunklau  and Julien Rouhaud for the hard work on the GUI.  
 
-POWA is an open project available under the PostgreSQL License. Any contribution to build a better tool is
-welcome. You just have to send your ideas, features requests or patches
+POWA is an open project available under the PostgreSQL License. Any contribution to build a better tool is welcome. You just have to send your ideas, features requests or patches
 using the GitHub tools or directly to powa@dalibo.com
 
 ## Links :
