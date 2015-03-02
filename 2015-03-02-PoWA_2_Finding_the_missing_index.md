@@ -6,12 +6,12 @@ DALIBO is proud to present the second release of PoWA, the PostgreSQL Workload A
 
 ## Complete rewrite of the User Interface
 
-The first major change is the new graphic design : we've rebuilt the web interface from scratch and placed it on a separate module called [powa-web](https://github.com/dalibo/powa-web). It is now easier to move the PoWA interface off of the database server.
+The first major change is the new graphic design : we've rebuilt the web interface from scratch and placed it on a separate module called [powa-web](https://github.com/dalibo/powa-web). It now easier to move the PoWA interface outside of the database instance.
 
 The new interface is based on the previous version and it adds many improvements, including:
 
 * More graphs
-* New types of graph : Bar / Pie Charts
+* New types of graph : Histogramm / Pie Charts
 * New configuration view
 * New index suggestion widget
 * New physical resource consumption graphs
@@ -26,9 +26,9 @@ Screenshot:
 
 ## Advanced Filesystem Stats
 
-Second, the core-engine of PoWA is now a separate module too: it's called [powa-archivist](https://github.com/dalibo/powa-archivist) and we've extended it to archive any kind of internal stats. The main source of stats remains the pg_stat_statements extension but we've integrated 2 other extensions: [pg_qualstats](https://github.com/dalibo/pg_qualstats) and [pg_stat_kcache](https://github.com/dalibo/pg_stat_kcache).
+Second, the core-engine of PoWA is now a separate module too: it's called [powa-archivist](https://github.com/dalibo/powa-archivist) and we've extended it to archive any kind of internal stats. The main source of stats remains the pg_stat_statments extension but we've integrated 2 other extensions: [pg_qualstats](https://github.com/dalibo/pg_qualstats) and [pg_stat_kcache](https://github.com/dalibo/pg_stat_kcache).
 
-With pg_stat_kcache, PoWA is now able to gather statistics about the physical disk access and the CPU consumption of each PostgreSQL backend. This allows the DBA to get a glimpse of the OS-level cache hit ratio.
+With pg_stat_kcache, PoWA is now able to gather statistics about the physical disk access and the CPU consumption of each PostgreSQL backend.
 
 Screenshot:
 
@@ -36,7 +36,7 @@ Screenshot:
 
 ##  Missing Index Finder + Advanced WHERE Clause Analyzer
 
-Third major improvement, with pg_qualstats PoWA is now collecting metrics about the operations in the WHERE clause of each query. With this data, you can know what are the most common values in your SQL statements and evaluate their "selectivity". And for columns with a very high selectivity and no index, PoWA will suggest index creation to speed up you queries.
+Third major improvements, with pg_qualstats PoWA is now collecting metrics about the operations in the WHERE clause of each query. With this data, you can know what are the most common values in your SQL statements and evaluate their "selectivity". And for columns with a very high selectivity and no index, PoWA will suggest index creation to speed up you queries.
 
 Screenshot:
 
