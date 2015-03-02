@@ -6,16 +6,42 @@ DALIBO is proud to present the second release of PoWA, the PostgreSQL Workload A
 
 ## Complete rewrite of the User Interface
 
+The first major change is the new graphic design : we've rebuilt the web interface from scratch and placed it on a separate module called [powa-web](). It now easier to the PoWA interface outside of the database instance.
 
+The new interface is based on the previous version and it adds many improvements, including:
+
+* More graphs
+* Better browser compatibility
+
+Screenshot:
 
 ## Advanced Filesystem Stats
 
+Second, the core-engine of PoWA is now a separate module too: it's called [powa-archivist]() and we've extended to it archive any kind of internal stats. The main source of stats remains the pg_stat_statments extension but we've integrated 2 other extensions: [pg_qualstats](https://github.com/dalibo/pg_qualstats) and [pg_stat_kcache](https://github.com/dalibo/pg_stat_kcache).
+
+With pg_stat_kcache, PoWA is now able to gather statistics about the physical disk access and the CPU consumption of each PostgreSQL backend.
+
+Screenshot:
+
+
 ##  Missing Index Finder + Advanced WHERE Clause Analyzer
 
+Third:  
 
 
-For the complete list of changes, please checkout the release note on
-[https://github.com/dalibo/powa/blob/master/CHANGELOG.md](https://github.com/dalibo/powa/blob/master/CHANGELOG.md)
+Screenshot:
+
+## Disruptive changes
+
+It was a hard choice but if we want to implement ground-breaking features like the Missing Index Finder, we need to use the latest capacities of PostgreSQL and thus we decided to drop the compatibility witu PostgreSQL 9.3.
+
+Of course, we will continue to maintain PoWA v1.2 and you can continue to use it on your PostgreSQL 9.3 servers. In a nutshell, If you already use PoWA here's what you need to know: 
+
+* If you're running PostgreSQL 9.4, we recommend that you switch to PoWA 2.0 
+* If you're running PostgreSQL 9.3, we can either keep PoWA 1.2 or upgrade your PostgreSQL instance and switch to PoWA 2.0
+
+Here's a detailed explanations on why we are [Moving Fast and Breaking Things](
+https://github.com/dalibo/powa/wiki/Moving-Fast-and-Breaking-Things)
 
 ## Credits & Licence 
 
@@ -27,10 +53,18 @@ using the GitHub tools or directly to powa@dalibo.com
 
 ## Links :
 
+For PoWA 2.0:
+
   * Download : [http://dalibo.github.io/powa/](http://dalibo.github.io/powa/)
   * Demo : [http://demo-powa.dalibo.com](http://demo-powa.dalibo.com)  (login/pass = powa/demo)
+  * Doc : [http://powa.readthedocs.org/](http://powa.readthedocs.org/)
 
+For the new stats extensions:
+  * [pg_stat_kcache](https://github.com/dalibo/pg_stat_kcache)
+  * [pg_qualstats](https://github.com/dalibo/pg_qualstats) 
 
+For the complete list of changes, please checkout the release note on
+[https://github.com/dalibo/powa/blob/master/CHANGELOG.md](https://github.com/dalibo/powa/blob/master/CHANGELOG.md)
 --------------
 
 **About POWA** :
