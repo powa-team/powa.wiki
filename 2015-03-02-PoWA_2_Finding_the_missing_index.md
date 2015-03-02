@@ -33,14 +33,14 @@ Screenshot:
 
 ## Disruptive changes
 
-It was a hard choice but if we want to implement ground-breaking features like the Missing Index Finder, we need to use the latest capacities of PostgreSQL and thus we decided to drop the compatibility witu PostgreSQL 9.3.
+It was a hard choice but if we want to implement ground-breaking features like the Missing Index Finder, we need to use the latest capacities of PostgreSQL and thus we decided to drop the compatibility with PostgreSQL 9.3.
 
 Of course, we will continue to maintain PoWA v1.2 and you can continue to use it on your PostgreSQL 9.3 servers. In a nutshell, If you already use PoWA here's what you need to know: 
 
 * If you're running PostgreSQL 9.4, we recommend that you switch to PoWA 2.0 
-* If you're running PostgreSQL 9.3, we can either keep PoWA 1.2 or upgrade your PostgreSQL instance and switch to PoWA 2.0
+* If you're running PostgreSQL 9.3, you can either keep PoWA 1.2 or upgrade your PostgreSQL instance and switch to PoWA 2.0
 
-Here's a detailed explanations on why we are [Moving Fast and Breaking Things](
+Here's a detailed explanation on why we are [Moving Fast and Breaking Things](
 https://github.com/dalibo/powa/wiki/Moving-Fast-and-Breaking-Things)
 
 ## Credits & Licence 
@@ -70,7 +70,7 @@ For the complete list of changes, please checkout the release note on [https://g
 
 **About POWA** :
 
-PoWA is PostgreSQL Workload Analyzer that gathers performance stats and provides real-time charts and graph to help monitor and tune your PostgreSQL servers. It is similar to Oracle AWR or SQL Server MDW.
+PoWA is a PostgreSQL Workload Analyzer that gathers performance stats and provides real-time charts and graph to help monitor and tune your PostgreSQL servers. It is similar to Oracle AWR or SQL Server MDW.
 
 Code & Demo at [http://dalibo.github.io/powa/](http://dalibo.github.io/powa/)
 
