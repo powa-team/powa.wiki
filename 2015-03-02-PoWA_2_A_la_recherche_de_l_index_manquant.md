@@ -2,11 +2,11 @@
 
 _Paris, le 2 mars 2015_
 
-DALIBO est fière de présenter la deuxième version majeure de PoWA, un analyseur de trafic en temps-réel pour PostgreSQL.
+DALIBO est fière de présenter la deuxième version majeure de PoWA, un analyseur de trafic en temps réel pour PostgreSQL.
 
 ## Réécriture complète de l'interface utilisateur
 
-Le premier changement majeur est la nouveau design de l'IHM : nous avons tout reconstruit à partir de zéro et placé le code dans un module indépendant nommé [powa-web](https://github.com/dalibo/powa-web). Désormais il est plus simple d'installer l'interface utilistaeur en dehors du serveur PostgreSQL.
+Le premier changement majeur est le nouveau design de l'IHM : nous avons tout reconstruit à partir de zéro et placé le code dans un module indépendant nommé [powa-web](https://github.com/dalibo/powa-web). Désormais il est plus simple d'installer l'interface utilisateur en dehors du serveur PostgreSQL.
 
 La nouvelle interface est basée sur la version précédente et elle apporte beaucoup d'améliorations, notamment : 
 
@@ -16,7 +16,7 @@ La nouvelle interface est basée sur la version précédente et elle apporte bea
 * Un widget pour la suggestion d'index
 * Un graphe pour suivre l'usage des ressources physiques 
 * Un tableau de requêtes amélioré
-* un fil d'ariane sur chaque page
+* Un fil d'ariane sur chaque page
 * Compatibilité avec Python 2.6, 2.7 and 3.4
 * Meilleur support des différents navigateurs
 
@@ -26,9 +26,9 @@ Screenshot:
 
 ## Statistiques avancées 
 
-Deuxième amélioration: le moteur de PoWA a également été placé dans un module indépendant, nommé [powa-archivist](https://github.com/dalibo/powa-archivist) et nous l'avons transformé pour qu'il puisse archiver toutes sortes de stats internes. La source principales d'info reste l'extension pg_stat_statements mais nous avons aussi intégré deux autres extensions: [pg_qualstats](https://github.com/dalibo/pg_qualstats) et [pg_stat_kcache](https://github.com/dalibo/pg_stat_kcache).
+Deuxième amélioration: le moteur de PoWA a également été placé dans un module indépendant, nommé [powa-archivist](https://github.com/dalibo/powa-archivist) et nous l'avons transformé pour qu'il puisse archiver toutes sortes de stats internes. La source principale d'info reste l'extension pg_stat_statements, mais nous avons aussi intégré deux autres extensions: [pg_qualstats](https://github.com/dalibo/pg_qualstats) et [pg_stat_kcache](https://github.com/dalibo/pg_stat_kcache).
 
-Grace à pg_stat_kcache, PoWA est maintenant capable de collecter des statistiques sur les accès aux disques et sur le consommation CPU pour chaque backend PostgreSQL. Cela permet aux DBA d'avoir une estimation du ratio "cache hit" au niveau OS.
+Grace à pg_stat_kcache, PoWA est maintenant capable de collecter des statistiques sur les accès aux disques et sur la consommation CPU pour chaque backend PostgreSQL. Cela permet aux DBA d'avoir une estimation du ratio "cache hit" au niveau OS.
 
 Screenshot:
 
@@ -36,7 +36,7 @@ Screenshot:
 
 ##  Détecteur d'index manquant + Analyseur de clauses WHERE 
 
-Troisième amélioration majeure: avec pg_qualstats PoWA peut désormais collecter des métriques sur les opérateurs dans la clause WHERE de chaque requête. Avec ces données, il possible de connaitres les valeurs les plus communes dans les requêtes SQL et le taux de "sélectivité" de chaque opérateur. Pour la colonne ayant un sélectivité très forte, PoWA pourra proposer la création d'un index approprié si ce n'est pas déjà fait.  
+Troisième amélioration majeure: avec pg_qualstats, PoWA peut désormais collecter des métriques sur les opérateurs dans la clause WHERE de chaque requête. Avec ces données, il est possible de connaître les valeurs les plus communes dans les requêtes SQL et le taux de "sélectivité" de chaque opérateur. Pour la colonne ayant une sélectivité très forte, PoWA pourra proposer la création d'un index approprié si ce n'est pas déjà fait.  
 
 Screenshot:
 
@@ -45,21 +45,21 @@ Screenshot:
 
 ## Des changements radicaux
 
-Le choix était difficile mais pour implémenter des fonctionnalités innovantes comme le détecteur d'index manquant, nous avons besoin des dernières fonctionnalités de PostgreSQL. Dès lors nous avons décidé d'abandonner la compatibilité avec PostgreSQL 9.3.
+Le choix était difficile, mais pour implémenter des fonctionnalités innovantes comme le détecteur d'index manquant, nous avons besoin des dernières fonctionnalités de PostgreSQL. Dès lors nous avons décidé d'abandonner la compatibilité avec PostgreSQL 9.3.
 
-Bien sur, nous allons continuer à maintenir PoWA v1.2 et vous pouvez continuer à utiliser cette version sur vous l'utiliser sur vos instances PostgreSQL 9.3. En deux mots, voici nos recommandations :  
+Bien sûr, nous allons continuer à maintenir PoWA v1.2 et vous pouvez continuer à utiliser cette version sur vos instances PostgreSQL 9.3. En deux mots, voici nos recommandations :  
 
-* Si vous utilisez PostgreSQL 9.4, nous vous encourageons d'utiliser PoWA 2.0 
-* Si vous utilisez PostgreSQL 9.3, vous pour conserver PoWA 1.2 ou mettre à jour votre instance PostgreSQL et passer à PoWA 2.0
+* Si vous utilisez PostgreSQL 9.4, nous vous encourageons à utiliser PoWA 2.0 
+* Si vous utilisez PostgreSQL 9.3, vous pouvez conserver PoWA 1.2 ou mettre à jour votre instance PostgreSQL et passer à PoWA 2.0
 
-Voici une explication détaillée sur les raisons qui nous ont poussé à effectuer ces changements radicaux:  [Moving Fast and Breaking Things](
+Voici une explication détaillée sur les raisons qui nous ont poussés à effectuer ces changements radicaux:  [Moving Fast and Breaking Things](
 https://github.com/dalibo/powa/wiki/Moving-Fast-and-Breaking-Things)
 
 ## Remerciements & Licence 
 
-DALIBO remercie toutes les personnes qui ont contribué à cette version: Rodolphe Quiedeville, Hyunjun Kim, Grégoire Pineau, Ahmed Bessifi, exordium-frozen, Christopher Liu, menardorama and en particulier  Ronan Dunklau  et Julien Rouhaud pour leur travail de fond sur l'interface graphique.  
+DALIBO remercie toutes les personnes qui ont contribué à cette version: Rodolphe Quiedeville, Hyunjun Kim, Grégoire Pineau, Ahmed Bessifi, exordium-frozen, Christopher Liu, menardorama et en particulier Ronan Dunklau et Julien Rouhaud pour leur travail de fond sur l'interface graphique.  
 
-POWA est un projet ouvert sous licence PostgreSQL. Toute contribution consructive est la bienvenue. Vous envoyer vos remarques, vos idées et vos patchs via les outils github ou à l'adresse powa@dalibo.com
+POWA est un projet ouvert sous licence PostgreSQL. Toute contribution constructive est la bienvenue. Vous pouvez envoyer vos remarques, vos idées et vos patchs via les outils github ou à l'adresse powa@dalibo.com
 
 ## Liens :
 
@@ -67,14 +67,14 @@ Pour PoWA 2.0:
   * Téléchargement: [http://dalibo.github.io/powa/](http://dalibo.github.io/powa/)
   * Démo: [http://demo-powa.dalibo.com](http://demo-powa.dalibo.com)  (login/pass = powa/demo)
   * Doc: [http://powa.readthedocs.org/](http://powa.readthedocs.org/)
-  * List de discussion: [https://groups.google.com/forum/?hl=fr#!forum/powa-users](https://groups.google.com/forum/?hl=fr#!forum/powa-users)
+  * Liste de discussion: [https://groups.google.com/forum/?hl=fr#!forum/powa-users](https://groups.google.com/forum/?hl=fr#!forum/powa-users)
   * Issues: [https://github.com/dalibo/powa/issues](https://github.com/dalibo/powa/issues)
 
 Pour les nouvelles extensions :
   * [pg_stat_kcache](https://github.com/dalibo/pg_stat_kcache)
   * [pg_qualstats](https://github.com/dalibo/pg_qualstats) 
 
-Pour une liste complète des changements, vous pouvez consulter le note de version : [http://powa.readthedocs.org/en/latest/releases/v2.0.html](http://powa.readthedocs.org/en/latest/releases/v2.0.html)
+Pour une liste complète des changements, vous pouvez consulter la note de version : [http://powa.readthedocs.org/en/latest/releases/v2.0.html](http://powa.readthedocs.org/en/latest/releases/v2.0.html)
 
 
 
