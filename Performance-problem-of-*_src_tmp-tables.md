@@ -38,4 +38,14 @@ Here are the possible approaches:
 
 ## general compatibility
 
-Any solution has to ensure that it's compatible with existing version of powa-collector.
+### powa-collector
+
+Any solution has to ensure that it maintain the compatibility with powa-collector.  For instance, anything changed in a new-version of powa-collector has to be compatible with older version of powa-archivist, and vice versa.
+
+As a reminder, powa-collector writes the data to the `*_src_tmp` using
+
+```sql
+COPY xxx_src_tmp FROM stdin;
+```
+
+So any changes in powa-archivist have to maintain that compatibility (either natively with partitions, or explicitly with a trigger), as otherwise older versions of powa-collector wouldn't work anymore.
